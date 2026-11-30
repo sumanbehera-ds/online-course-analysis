@@ -55,7 +55,7 @@ From the unfiltered report:
 
 ## Data
 
-The source file is [`data/Online_Courses.csv`](data/Online_Courses.csv): 8,092 rows from Coursera, FutureLearn, Udacity and Simplilearn. **Scope:** only the 2,819 Coursera rows have category, language and course type, so the dashboard analyses Coursera courses. See [`data/README.md`](data/README.md) for the data dictionary.
+The source file is [`data/Online_Courses.csv`](data/Online_Courses.csv): 8,092 rows from Coursera, FutureLearn, Udacity and Simplilearn. **Scope:** only the 2,819 Coursera rows have category, language and course type, so the dashboard analyses Coursera courses.
 
 | Table | Key fields |
 |---|---|
@@ -88,8 +88,7 @@ The report page is a fixed 1500 x 2000 px canvas, designed for desktop viewing.
 ```
 ├── Online_Course_Analysis.pbix    Power BI report and data model
 ├── data/
-│   ├── Online_Courses.csv         Source data (8,092 rows, 4 sites)
-│   └── README.md                  Data dictionary and scope notes
+│   └── Online_Courses.csv         Source data (8,092 rows, 4 sites)
 ├── docs/
 │   ├── dashboard-preview.png      Screenshot used in this README
 │   ├── Online_Course_Analysis.pdf Static PDF export of the report
