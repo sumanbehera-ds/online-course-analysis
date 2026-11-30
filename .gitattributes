@@ -1,0 +1,5 @@
+# Keep binary files from being diffed or line-ending converted
+*.pbix binary
+*.png binary
+*.pdf binary
+*.csv text eol=lf
