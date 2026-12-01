@@ -1,4 +1,4 @@
-# Online Course Analysis Dashboard
+# Online Course Analysis
 
 ![Power BI](https://img.shields.io/badge/Power_BI-Dashboard-F2C811?logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-Measures-0078D4)
