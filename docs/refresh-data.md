@@ -10,7 +10,7 @@ The `.pbix` stores the path of the CSV it was built from, usually an absolute pa
 
 ## If a visual breaks after refresh
 
-- - Check that the column names in the CSV are unchanged (Category, Sub-Category, Course Type, Language, Number of viewers, Duration, Rating, Skills, Instructors, Subtitle Languages). A renamed column breaks the visuals that use it.
+- Check that the column names in the CSV are unchanged (Category, Sub-Category, Course Type, Language, Number of viewers, Duration, Rating, Skills, Instructors, Subtitle Languages). A renamed column breaks the visuals that use it.
 - In **Transform data**, open each query and look for a step with an error icon, usually a changed-type or removed-column step.
 - In the **Model** view, confirm the relationship between `Online_Courses` and `Teachers` still exists.
 
